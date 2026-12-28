@@ -179,7 +179,7 @@ $response.value | Select-Object usageStartTime, usageEndTime, resourceUri, quant
 ### After (Modern API)
 ```powershell
 # Modern Exports API (Supported)
-$uri = "https://management.azure.com/subscriptions/$subscriptionId/providers/Microsoft.CostManagement/exports/$exportName?api-version=2023-03-01"
+$uri = "https://management.azure.com/subscriptions/$subscriptionId/providers/Microsoft.CostManagement/exports/${exportName}?api-version=2023-03-01"
 ```
 
 **What changed:**  

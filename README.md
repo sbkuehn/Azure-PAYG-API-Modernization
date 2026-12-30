@@ -220,4 +220,4 @@ Copyright (c) 2025
 ## Author  
 **Shannon Eldridge-Kuehn**  
 Principal Solutions Architect | Cloud, FinOps, and Platform Engineering  
-[shankuehn.io](https://www.shankuehn.io)
+[wrongroadsworthtaking.com](https://wrongroadsworthtaking.com)

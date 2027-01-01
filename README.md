@@ -219,5 +219,5 @@ Copyright (c) 2025
 
 ## Author  
 **Shannon Eldridge-Kuehn**  
-Principal Solutions Architect | Cloud, FinOps, and Platform Engineering  
+Principal Architect, Cloud & AI @ Myriad360 | Cloud, FinOps, and Platform Engineering  
 [wrongroadsworthtaking.com](https://wrongroadsworthtaking.com)
